@@ -1,7 +1,8 @@
 ###Kat Shay PBC450#######################################################################
 ##Code from Dr. Suzy Strickler, modified slightly for assignment###
 
-# 5. Run Nanoplot                                                                                                                                            
+# 5. Run Nanoplot  
+##Make sure you're in the right directory 
 cd ~/PBC450_2025/soil_metagenomics/20251107_1254_MN29288_FBE86142_e0306a7f/pod5/demux/
 #run nanoplot for barcode 21
 NanoPlot -o barcode21_np --fastq e0306a7f-0f47-436a-bfef-23e64d0532f5_SQK-RBK114-24_barcode21.fastq
